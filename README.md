@@ -4,7 +4,7 @@
 
 
 
-## 🚀 Overview
+## Overview
 
 Traditional learned query optimizers often suffer from unpredictable slowdowns on unseen or rare query patterns. DataSwift addresses this by integrating:  
 1. **LLM‐derived SQL embeddings** and **GNN‐based plan encodings** for rich query representations  
@@ -14,14 +14,14 @@ Traditional learned query optimizers often suffer from unpredictable slowdowns o
 
 
 
-## 🎯 Key Features
+## Key Features
 
 - **Zero Catastrophic Regressions**: Only 0.7 % of queries ever slow down, and none exceed catastrophic thresholds.  
 - **Tail‐Latency Speedups**: Achieves a 1.4× speedup on the slowest 5 % of queries and a 1.1× end‐to‐end workload improvement 
 - **Safe Hint Recommendation**: Combines IMC’s calibrated predictions with a memory cache and bandit selector to ensure stability.
 
 
-## 🏗️ Architecture
+## Architecture
 
 Full details are located in  [Extended Abstract](./Inductive_Matrix_Completion_with_Embedding_Memory_and_Bandit_Exploration_for_Safe_Hint_Recommendation__Extended_Abstract.pdf).
 
