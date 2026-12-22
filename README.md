@@ -1,6 +1,6 @@
 # DataSwift
 
-**DataSwift** is a tool that speeds up query workloads while being safe and easily deployable.
+**DataSwift** is a tool that speeds up query workloads while being safe and easily deployable. Feel free to contact if you'd like to incorporate DataSwift in your workloads!
 
 
 
